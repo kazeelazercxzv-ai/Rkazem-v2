@@ -10,7 +10,7 @@ jobs:
       - name: Unzip project
         run: |
           mkdir proj
-          unzip -o rkazem-v2.zip -d proj
+          unzip -o "$(ls -t *.zip | head -1)" -d proj
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
